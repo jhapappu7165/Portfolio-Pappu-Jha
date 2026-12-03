@@ -55,13 +55,17 @@ nav a.active { color: var(--text); border-bottom-color: var(--accent); }
 
 /* ---------- typography ---------- */
 main { padding-top: 40px; padding-bottom: 56px; }
+main.wrap { padding-top: 36px; padding-bottom: 40px; }
+main > section:last-child > :last-child,
+main > section:last-child .project:last-child,
+main > section:last-child .entry:last-child { margin-bottom: 0; }
 h1 { font-size: 2.1rem; font-weight: 600; line-height: 1.2; margin: 0 0 18px; }
 h2 {
   font-size: 1.3rem; font-weight: 600; margin: 0 0 14px; padding-bottom: 6px;
   border-bottom: 1px solid var(--rule);
 }
 h3 { font-size: 1.05rem; font-weight: 600; margin: 0 0 4px; }
-section { margin-top: 44px; }
+section { margin-top: 56px; }
 main > h1 + section, main > h1 + p + section, main > h1 + .cv-actions { margin-top: 28px; }
 p { margin: 0 0 14px; }
 ul, ol { margin: 0 0 14px; padding-left: 22px; }
@@ -90,7 +94,8 @@ h3.sect { margin-top: 30px; font-size: 1.1rem; }
   letter-spacing: 0.08em; color: var(--muted);
 }
 .contact-list.big { font-size: 1.05rem; }
-.contact-list.big .label { display: inline-block; width: 90px; }
+.contact-list.big li { display: grid; grid-template-columns: 90px 1fr; gap: 0 10px; align-items: baseline; }
+.contact-list.big .label { display: block; }
 .profile-links { list-style: none; padding: 12px 0 0; margin: 0; border-top: 1px solid var(--rule); font-size: 0.95rem; }
 .profile-links li { margin-bottom: 4px; }
 
@@ -116,8 +121,13 @@ h3.sect { margin-top: 30px; font-size: 1.1rem; }
 .entry.compact { margin-bottom: 10px; }
 .entry.compact .when { padding-top: 3px; }
 
-.project { margin-bottom: 26px; }
-.project h3 { font-size: 1.08rem; }
+.project { margin-bottom: 42px; }
+.project h3 { font-size: 1.08rem; line-height: 1.4; margin-bottom: 6px; }
+.project .meta { margin-bottom: 12px; line-height: 1.5; }
+.project ul { margin: 0; padding-left: 22px; }
+.project li { margin-bottom: 10px; line-height: 1.6; }
+.project li:last-child { margin-bottom: 0; }
+p.org + .project { margin-top: 26px; }
 
 .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
 .cols h3 { margin-top: 14px; }
@@ -166,13 +176,16 @@ form button { margin-top: 16px; }
 @media (max-width: 860px) {
   .cols { grid-template-columns: 1fr 1fr; }
 }
-@media (max-width: 760px) {
-  body { font-size: 17px; }
+/* collapse the menu before the nav links would wrap */
+@media (max-width: 900px) {
   .nav-toggle { display: inline-block; }
   nav { position: absolute; left: 0; right: 0; top: 64px; background: var(--bg); border-bottom: 1px solid var(--rule); display: none; }
   nav.open { display: block; }
   nav ul { flex-direction: column; padding: 8px 24px 14px; gap: 0; }
   nav a { padding: 10px 0; width: 100%; }
+}
+@media (max-width: 760px) {
+  body { font-size: 17px; }
   .profile { grid-template-columns: 1fr; gap: 26px; }
   .profile-side img { max-width: 220px; }
   .entry { grid-template-columns: 1fr; gap: 2px; }
