@@ -1,30 +1,50 @@
-# 🌐 Pappu Jha – Personal Portfolio Website
+# Pappu Jha – Academic Portfolio
 
-Welcome to the official repository for my personal portfolio website, built to showcase my journey, skills, and projects as a Computer Science undergraduate at the University of Southern Mississippi.
+Personal academic website of Pappu Jha, a Computer Science undergraduate at The University of Southern Mississippi.
 
-🔗 Visit the live site: [jhapappu.com.np](https://jhapappu.com.np)
+Live site: [jhapappu.com.np](https://jhapappu.com.np)
 
----
+## Pages
 
-## ✨ Features
+| Page | What it shows |
+|---|---|
+| `index.html` | Home: short bio, research interests, graduate study plans |
+| `research.html` | Research interests and projects |
+| `publications.html` | Papers, preprints, and presentations |
+| `experience.html` | Research, work, teaching, and leadership |
+| `education.html` | Degree, coursework, and honors |
+| `talks.html` | TEDx talk, podcasts, and media |
+| `cv.html` | CV that can be read online or downloaded |
+| `contact.html` | Email and profile links |
 
-- 💼 Professional introduction and typewriter animation
-- 🧠 Fields of interest: Data Science & Machine Learning
-- 📱 Fully responsive design (mobile & desktop)
-- 📥 Contact form integrated with Google Sheets using Apps Script
-- 📄 Resume download button
-- 🔗 Social links (GitHub, LinkedIn)
-- 🧠 SEO optimized (robots.txt, sitemap, Google indexing)
+## Folder layout
 
----
+```
+├── *.html                  The pages above
+├── Curriculum_Vitae__Pappu_Jha_.pdf   The CV
+├── assets/
+│   ├── css/style.css       Site styling
+│   ├── js/script.js        Mobile menu
+│   └── images/             Photos
+├── CNAME                   Custom domain
+├── robots.txt, sitemap.xml Search engine files
+└── google…html             Google Search Console verification
+```
 
-## 🛠️ Tech Stack
+## View it on your computer
 
-- **HTML5 / CSS3 / JavaScript**
-- **Google Apps Script** (form backend)
-- **GitHub Pages** (hosting)
-- **Cloudflare** (domain + HTTPS enforcement)
+No install needed. Open a terminal in this folder and run:
 
-## ⭐ Star This Repo
+```bash
+python3 -m http.server 8000
+```
 
-If you found this useful, please consider starring the repo to support the project!
+Then open <http://localhost:8000>.
+
+## Update the CV
+
+Replace `Curriculum_Vitae__Pappu_Jha_.pdf` with the new file, keeping the same name. In `cv.html`, change the number after `?v=` everywhere it appears (for example, to today's date) so browsers load the new copy instead of an old one.
+
+## Hosting
+
+The site is hosted for free on GitHub Pages. Changes merged into `main` go live within a few minutes.
