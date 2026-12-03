@@ -118,7 +118,7 @@ h3.sect { margin-top: 30px; font-size: 1.1rem; }
 .media li { margin-bottom: 10px; }
 .media .title { font-weight: 600; }
 .media li { margin-bottom: 14px; }
-.media .desc { display: block; color: var(--muted); font-size: 0.95rem; margin-top: 2px; }
+.media .desc { color: var(--muted); font-size: 0.95rem; font-style: italic; }
 
 /* ---------- entries (CV style) ---------- */
 .entry { display: grid; grid-template-columns: 170px 1fr; gap: 24px; margin-bottom: 26px; }
