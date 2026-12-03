@@ -55,7 +55,7 @@ nav a.active { color: var(--text); border-bottom-color: var(--accent); }
 
 /* ---------- typography ---------- */
 main { padding-top: 40px; padding-bottom: 56px; }
-main.wrap { padding-top: 36px; padding-bottom: 40px; }
+main.wrap { padding-top: 56px; padding-bottom: 40px; }
 main > section:last-child > :last-child,
 main > section:last-child .project:last-child,
 main > section:last-child .entry:last-child { margin-bottom: 0; }
@@ -93,9 +93,13 @@ h3.sect { margin-top: 30px; font-size: 1.1rem; }
   display: block; font-family: var(--sans); font-size: 0.7rem; text-transform: uppercase;
   letter-spacing: 0.08em; color: var(--muted);
 }
-.contact-list.big { font-size: 1.05rem; }
-.contact-list.big li { display: grid; grid-template-columns: 90px 1fr; gap: 0 10px; align-items: baseline; }
+.contact-list.big { font-size: 1.1rem; margin: 28px 0 0; }
+.contact-list.big li { display: grid; grid-template-columns: 110px 1fr; gap: 0 16px; align-items: baseline; margin: 0; padding: 18px 0; border-bottom: 1px solid var(--rule); }
+.contact-list.big li:first-child { border-top: 1px solid var(--rule); }
 .contact-list.big .label { display: block; }
+.contact-list.big a { justify-self: start; }
+.contact-single { max-width: 680px; margin-top: 8px; }
+.contact-single > p { font-size: 1.1rem; line-height: 1.7; margin-bottom: 0; }
 .profile-links { list-style: none; padding: 12px 0 0; margin: 0; border-top: 1px solid var(--rule); font-size: 0.95rem; }
 .profile-links li { margin-bottom: 4px; }
 
