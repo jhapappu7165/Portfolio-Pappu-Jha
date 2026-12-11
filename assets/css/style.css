@@ -135,6 +135,15 @@ h3.sect { margin-top: 30px; font-size: 1.1rem; }
 .project li:last-child { margin-bottom: 0; }
 p.org + .project { margin-top: 26px; }
 
+/* Research page: role header, then the projects done in that role */
+.role-block { background: var(--bg-soft); border-left: 4px solid var(--accent); padding: 18px 22px; margin-bottom: 34px; }
+.role-block .role-title { font-size: 1.25rem; margin: 0 0 4px; }
+.role-block .org { margin: 0 0 6px; }
+.role-block .advisor { margin: 0; font-style: italic; color: var(--muted); font-size: 0.95rem; }
+.project-heading { font-family: var(--sans); font-size: 0.95rem; font-weight: 600; color: var(--muted); letter-spacing: 0.02em; margin: 0 0 20px; }
+.projects { margin-left: 10px; padding-left: 26px; border-left: 2px solid var(--rule); }
+.projects .project h4 { font-size: 1.08rem; font-weight: 600; line-height: 1.4; margin: 0 0 6px; color: var(--accent); }
+
 .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
 .cols h3 { margin-top: 14px; }
 .cols > div > h3:first-child { margin-top: 0; }
@@ -202,6 +211,8 @@ form button { margin-top: 16px; }
   .skills dd { margin-bottom: 10px; }
   .news li { grid-template-columns: 1fr; gap: 0; }
   .cv-frame object, .cv-frame iframe { height: 700px; }
+  .projects { margin-left: 2px; padding-left: 16px; }
+  .role-block { padding: 14px 16px; }
   h1 { font-size: 1.8rem; }
   .profile-main h1 { font-size: 2rem; }
 }
